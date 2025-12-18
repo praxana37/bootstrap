@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<head>
+<link rel="stylesheet" href="/lib/bootstrap.5.3.8/css/bootstrap.min.css">
+<script src="/lib/bootstrap.5.3.8/js/bootstrap.bundle.min.js"></script>
+</head>
+<div class="accordion" id="divdrink">
+    <div class="accordion-item">
+    <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#divhot" aria-expanded="true" aria-controls="divhot">Hot</button>
+    <div id="divhot" class="accordion-collapse collapse show" data-bs-parent="#divdrink">
+        <div class="accordion-body">
+            <ul>
+                <li>Coffee</li>
+                <li>Tea</li>
+                <li>Milk</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<div class="accordion-item">
+    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#divcool" aria-expanded="false" aria-controls="divcool">Cool</button>
+    <div id="divcool" class="accordion-collapse collapse " data-bs-parent="#divdrink">
+        <div class="accordion-body">
+            <ul>
+                <li>Coke</li>
+                <li>Pepsi</li>
+                <li>7Up</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<div class="accordion-item">
+    <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#divsoft" aria-expanded="false" aria-controls="divsoft">Soft</button>
+    <div id="divsoft" class="accordion-collapse collapse" data-bs-parent="#divdrink">
+        <div class="accordion-body">
+            <ul>
+                <li>Mango Juice</li>
+                <li>Orange Juice</li>
+                <li>Apple Juice</li>
+            </ul>
+        </div>
+    </div>
+</div>
+</div>

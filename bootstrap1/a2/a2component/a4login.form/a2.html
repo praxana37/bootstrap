@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<head>
+<link rel="stylesheet" href="/lib/bootstrap.5.3.8/css/bootstrap.min.css"/>
+<script src="/lib/bootstrap.5.3.8/js/bootstrap.bundle.min.js"></script>
+<style>
+    *{
+        margin: 5px;
+    }
+</style>
+</head>
+
+<form onsubmit='return' false>
+    <div class='form-group'>
+        <label for='tbx1'>Example label</label>
+        <input type='text' id='tbx1' class='form-control'>
+        <small class='form-text text-muted'>Short Description</small>
+    </div>
+    <div class='form-group'>
+        <label for='cmbbx1'>Example Select</label>
+        <select id='cmbbx1' class='form-control'>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+        </select>
+    </div>
+
+    <div class='form-group'>
+        <label for='Lstbx1'>Example Multiple Select</label>
+        <select id='Lstbx1'multiple='multiple' class='form-control'>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+        </select>
+    </div>
+
+    <div class='form-group'>
+        <label for='file1'>Example file input</label>
+        <input type='file' id='file1' class='form-control-file'>
+    </div>
+    <div class='form-group'>
+        <label for='ta1'>Example textarea</label>
+        <textarea type='ta1' aria-rows='3' class='form-control'></textarea>
+    </div>
+    <div class='form-group'>
+        <label for='tbxLg'>Input Text Large</label>
+        <input type='text' id='tbxLg' placeholder='Input Text Large' class='form-control form-control-lg'>
+    </div>
+    <div class='form-group'>
+        <label for='tbxSm'>Input Text Small</label>
+        <input type='text' id='tbxSm' placeholder='Input Text Small' class='form-control form-control-sm'>
+    </div>
+
+    <button type='submit' class='btn btn-primary'>Submit</button>
+
+</form>

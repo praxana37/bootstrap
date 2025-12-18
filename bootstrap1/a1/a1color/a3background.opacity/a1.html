@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<head>
+<link rel="stylesheet" href="/lib/bootstrap.5.3.8/css/bootstrap.min.css"/>
+<script src="/lib/bootstrap.5.3.8/js/bootstrap.bundle.min.js"></script>
+</head>
+<div class="container">
+<div class="row">
+<div class="bg-opacity-10 udcwbc">Hello World!</div>
+<div class="bg-opacity-25 udcwbc">Hello World!</div>
+<div class="bg-opacity-50 udcwbc">Hello World!</div>
+<div class="bg-opacity-75 udcwbc">Hello World!</div>
+<div class="udcwbc">Hello World!</div>
+</div>
+</div>
+<script>
+const bcs1='bg-primary p-3 mb-3';
+document.querySelectorAll('.udcwbc').forEach(tag => tag.className += ` ${bcs1}`);
+</script>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<head>
+<script src="/lib/bootstrap.5.3.8/js/bootstrap.bundle.min.js"></script>
+<link rel="stylesheet" href="/lib/bootstrap.5.3.8/css/bootstrap.min.css"/>
+<link rel="stylesheet" href="/ulib/a1.css">
+
+<script>
+    function showOrHideAlert(){
+        if(btnShowOrHide.value === 'Show'){
+            btnShowOrHide.value='Hide';
+            dvAlert.attributes.class.value='toast show uMiddleuCenter';
+        } else {
+            btnShowOrHide.value='Show';
+            dvAlert.attributes.class.value='toast';
+        }
+    }
+
+</script>
+</head>
+<div id="dvAlert" class="toast uMiddleuCenter">
+    <div class="toast-header">
+        <strong class="me-auto">Drinks</strong>
+        <small>Categories</small>
+        <button class="btn-close" data-bs-dismiss="toast" aria-label="Close" onclick="showOrHideAlert();"></button>
+    </div>
+    <div class="toast-body">
+        Hot, Cool and SOft
+    </div>
+</div>
+
+<input type="button" id="btnShowOrHide" value="Show" onclick="showOrHideAlert();"/>

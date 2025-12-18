@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<head>
+<script src="/lib/bootstrap.5.3.8/js/bootstrap.bundle.min.js"></script>
+<link rel="stylesheet" href="/lib/bootstrap.5.3.8/css/bootstrap.min.css"/>
+<link rel="stylesheet" href="/ulib/a1.css">
+</head>
+<script>
+function btn_onclick(startValue){
+    var sv=startValue;
+    function startTask(){
+        document.title=sv + "%";
+        dv1.style.width=(sv + "%");
+        sv +=1;
+        if (sv > 100){
+            clearInterval(tid);
+        }
+    }
+    var tid=setInterval(startTask, 1000);
+}
+
+</script>
+<div class="progress">
+<div class="progress-bar progress-bar-striped progress-bar-animated"style="width: 75%;" id="dv1">
+</div>
+</div>
+<br>
+<button class="btn btn-info" onclick="btn_onclick(0);">Start</button>

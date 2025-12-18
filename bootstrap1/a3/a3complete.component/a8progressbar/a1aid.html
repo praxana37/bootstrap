@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<head>
+    <script>
+        function digitalClock(){
+            let h=new Date().getHours();
+            h = h > 9 ? h : ("0" + h);
+            let m=new Date().getMinutes();
+            m = m > 9 ? m : ("0" + m);
+            let s=new Date().getSeconds();
+            s = s > 9 ? s : ("0" + s);
+            let t=h + ":" + m + ":" + s;
+            document.title=t;
+            h01.innerText=t;
+
+        }
+        setInterval(digitalClock, 1000);
+    </script>
+</head>
+
+<h1 id="h01"></h1>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<head>
+<link rel="stylesheet" href="/lib/bootstrap.5.3.8/css/bootstrap.min.css"/>
+<script src="/lib/bootstrap.5.3.8/js/bootstrap.bundle.min.js"></script>
+</head>
+<script>
+    function showTabPane(panecaption){
+        ahot.attributes.class.value='nav-link';
+        acool.attributes.class.value='nav-link';
+        asoft.attributes.class.value='nav-link';
+
+        divhot.style.display='none';
+        divcool.style.display='none';  
+        divsoft.style.display='none';   
+        
+        if (panecaption == "Hot") {
+            ahot.attributes.class.value="nav-link-active";
+            divhot.style.display='block';
+        } else if (panecaption == "Cool"){
+            acool.attributes.class.value="nav-link-active";
+            divcool.style.display='block';
+        }
+    }
+</script>
+<div class="card text-center">
+    <div class="card-header">
+        <ul class="nav nav-tabs card-header-tabs">
+            <li class="nav-item">
+                <a id="ahot" class="nav-link" href="#" onclick="showTabPane('hot');">Hot</a>
+            </li>
+            <li class="nav-item">
+                <a id="acool" class="nav-link" href="#" onclick="showTabPane('cool');">Cool</a>
+            </li>
+            <li class="nav-item">
+                <a id="asoft" class="nav-link active disabled" href="#">Soft</a>
+            </li>
+        </ul>
+    </div>
+    <div class="card-body" id="divhot" style="display: none;">
+        <h5 class="card-title">Hot Drink</h5>
+        <p class="card-text">Categories are Coffee, Tea and Milk</p>
+        <a href="https://www.google.com" class="btn btn-primary">Google</a>
+    </div>
+    <div class="card-body" id="divcool" style="display: none;">
+    <h5 class="card-title">Cool Drink</h5>
+    <p class="card-text">Categories are Cokee, Pepsi and 7Up</p>
+    <a href="https://www.gmail.com" class="btn btn-primary">Gmail</a>
+    </div>
+    <div class="card-body" id="divsoft" >
+    <h5 class="card-title">Soft Drink</h5>
+    <p class="card-text">Categories are Orange, Apple and Mango Juices</p>
+    <a href="https://www.gmail.com" class="btn btn-primary">Google Meet</a>
+    </div>
+</div>

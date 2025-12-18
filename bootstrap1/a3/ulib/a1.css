@@ -1,0 +1,17 @@
+a{
+    text-decoration: none;
+    text-color: blue;
+    font-style: italic;
+
+}
+
+body{
+    margin: 10px;
+}
+
+.uMiddleuCenter{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}

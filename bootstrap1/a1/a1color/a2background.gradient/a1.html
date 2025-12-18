@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<head>
+<link rel="stylesheet" href="/lib/bootstrap.5.3.8/css/bootstrap.min.css"/>
+<script src="/lib/bootstrap.5.3.8/js/bootstrap.bundle.min.js"></script>
+</head>
+<div class="container">
+<div class="row">
+<div class="bg-primary udcwbc">.bg-primary</div>
+<div class="bg-secondary udcwbc">.bg-secondary</div>
+<div class="bg-success udcwbc">.bg-success</div>
+<div class="bg-danger udcwbc">.bg-danger</div>
+<div class="bg-warning udcwbc">.bg-warning</div>
+<div class="bg-info udcwbc">.bg-info</div>
+<div class="bg-light text-dark udcwbc">.bg-light</div>
+<div class="bg-dark text-white udcwbc">.bg-dark</div>
+</div>
+</div>
+
+<script>
+const bcs1='bg-gradient p-3 mb-3';
+document.querySelectorAll('.udcwbc').forEach(tag => tag.className += `${bcs1}`);
+</script>
